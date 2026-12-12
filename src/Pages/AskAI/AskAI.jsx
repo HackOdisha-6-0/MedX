@@ -36,7 +36,7 @@ const AskAI = () => {
   const inputRef = useRef(null);
 
   const ai = new GoogleGenAI({
-    apiKey: "AIzaSyC1X8_k-f4MACLi-mIJr2KpsoxbywDbt_0",
+    apiKey: import.meta.env.VITE_GEMINI_API_KEY,
   });
 
   const scrollToBottom = () => {

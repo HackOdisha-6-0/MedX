@@ -1,120 +1,142 @@
-# 🌍 MedX — African Union AI Healthcare Platform
+<div align="center">
+  <img src="./public/logo.png" alt="MedX logo" width="180"/>
 
-> **"Making healthcare accessible, fast, and reliable for everyone across Africa."**  
-> *Developed for the **African Union — AI for All Hackathon** (AYAB-DRR · Stellenbosch University · Anna Lindh Foundation · Co-funded by the European Union)*
+# MedX
 
----
+### African Union AI Healthcare Platform
 
-## 📌 Executive Summary
+**Accessible clinical guidance, telemedicine, prescriptions, and pharmacy discovery for Africa**
 
-**MedX** is an AI-powered healthcare ecosystem engineered to serve as an individual's first safe medical touchpoint. By uniting **Google Gemini artificial intelligence** grounded in **World Health Organization (WHO)** and **Africa CDC** clinical guidelines with certified telemedicine consultations, digital e-prescriptions, and an integrated e-pharmacy network, MedX tackles pressing public health and Disaster Risk Reduction (DRR) challenges across the 54 African Union Member States.
+[![Live Demo](https://img.shields.io/badge/Live-Demo-2563eb?style=for-the-badge&logo=vercel)](https://mmmmmmmvvvvvvvvvvv.vercel.app)
+[![Platform](https://img.shields.io/badge/Platform-Web-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/HackOdisha-6-0/MedX-Africa-Union-HackOdisha-6.0)
 
----
+</div>
 
-## 🌟 Core Pillars & Innovations
+## About
 
-### 1. 🩺 MedX AI Clinical Assistant & Triage
-- **WHO & Africa CDC Grounded Guidance**: Trained and structured on verified clinical protocols for African public health priorities:
-  - **Falciparum Malaria**: First-line Artemisinin Combination Therapy (ACT) regimens, rapid diagnostic test (RDT) interpretation, and cerebral malaria triage.
-  - **Mpox (Monkeypox Clade I & II)**: 5-stage synchronous lesion progression analysis (macules $\rightarrow$ papules $\rightarrow$ vesicles $\rightarrow$ pustules $\rightarrow$ crusts), strict isolation protocols, and PCR swab guidance.
-  - **Cholera & Acute Watery Diarrhea**: WHO Plan B moderate dehydration rehydration formula ($75\text{ mL/kg}$ over 4 hours), zinc supplementation, and Plan C emergency IV fluid triage.
-  - **Schistosomiasis (Bilharzia)**: Standardized Praziquantel dosing ($40\text{ mg/kg}$), terminal hematuria diagnostic screening, and freshwater snail exposure awareness.
-  - **Yellow Fever & Dengue**: Critical warning signs of plasma leakage and strict contraindication alerts for NSAIDs/Aspirin.
-  - **Tuberculosis (TB)**: WHO DOTS 6-month regimen and GeneXpert rapid molecular testing guidelines.
-- **🚨 Red-Flag Emergency Triage Detector**: Automatically flags life-threatening symptoms (convulsions, lethargy, severe respiratory distress, cyanosis, blackwater fever) and provides immediate access to emergency call lines across African nations (123 Egypt, 999 Kenya, 112 Pan-African).
-- **📶 Offline Clinical Triage Engine**: Fallback rule engine that provides verified medical protocols and emergency actions even when remote clinics experience intermittent or zero internet connectivity.
+MedX is an AI-powered healthcare platform developed for the African Union — AI for All Hackathon. It brings clinical triage, specialist discovery, digital prescriptions, and e-pharmacy services into one accessible experience.
 
-### 2. 👨‍⚕️ Online Doctor Tele-Consultations
-- Real-time directory and booking system for verified medical specialists across Egypt and Africa.
-- Specialty filters: Infectious Diseases, Tropical Medicine, Cardiology, Pediatrics, Neurology, Dermatology, and more.
+MedX combines Google Gemini 2.5 Flash, structured guidance based on WHO and Africa CDC priorities, and an offline clinical triage engine for regions with limited connectivity.
 
-### 3. 📝 Standardized Digital Prescriptions (e-Rx)
-- Structured digital prescription generation reducing handwriting ambiguity and counterfeit drug hazards.
-- Instant digital transfer to licensed partner pharmacies and PDF download for patients.
+> MedX provides preliminary guidance and does not replace in-person diagnosis or professional medical care.
 
-### 4. 💊 Integrated E-Pharmacy & Diagnostic Network
-- Seamless catalog for Over-The-Counter (OTC) health supplies and prescription-required medications.
-- Direct search for licensed pharmacies, medical analysis laboratories, and radiology centers.
+## Technology Stack
 
----
+### Frontend
 
-## 👥 Social Impact & Inclusion
+![React](https://img.shields.io/badge/React-19-20232A?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?logo=tailwindcss&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-7-CA4245?logo=reactrouter&logoColor=white)
+![Swiper](https://img.shields.io/badge/Swiper-12-6332F6?logo=swiper&logoColor=white)
 
-MedX is designed with universal accessibility at its heart:
-- **Remote & Rural Communities**: Overcomes geographic barriers, bringing specialized clinical knowledge to underserved regions.
-- **Women & Families**: Confidential, culturally sensitive maternal, neonatal, and reproductive health guidance.
-- **Children**: WHO IMCI (Integrated Management of Childhood Illness) triage for pediatric acute fever, dehydration, and malnutrition.
-- **Elderly & People with Disabilities**: Minimizes arduous physical travel through remote consultations and digital prescription refills.
+### AI and Data
 
----
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?logo=googlegemini&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?logo=axios&logoColor=white)
+![WHO](https://img.shields.io/badge/WHO_Protocols-0093D5?logo=worldhealthorganization&logoColor=white)
+![Africa CDC](https://img.shields.io/badge/Africa_CDC-FFD700)
 
-## 🛠️ Technology Stack
-
-| Layer | Technology |
+| Area | Technologies |
 |---|---|
-| **Frontend Framework** | React 19 + Vite |
-| **Styling & Design** | Tailwind CSS 4 + Lucide Icons + FontAwesome |
-| **Artificial Intelligence** | Google Gemini 2.5 Flash via `@google/genai` |
-| **State & Navigation** | React Router DOM 7 |
-| **Touch & Carousel** | Swiper |
-| **Offline Architecture** | Client-Side WHO Clinical Triage Engine |
+| Frontend | React 19, Vite, Tailwind CSS 4, React Router 7 |
+| AI | Google Gemini 2.5 Flash through `@google/genai` |
+| UI | Lucide React, FontAwesome, Swiper |
+| Data and Requests | Axios, browser state, local data |
+| Offline Support | Client-side African disease protocol and red-flag triage engine |
+| Clinical Guidance | WHO and Africa CDC protocols |
 
----
+## Key Features
 
-## 🔄 Live Demo Workflow
+- AI clinical assistant and symptom triage
+- WHO and Africa CDC grounded medical guidance
+- Offline fallback for malaria, mpox, cholera, schistosomiasis, yellow fever, dengue, tuberculosis, and pediatric conditions
+- Red-flag emergency detection and local emergency guidance
+- Specialist and doctor discovery
+- Tele-consultation workflows
+- Standardized digital prescription generation
+- E-pharmacy, laboratory, and radiology discovery
+- Responsive, accessible African-focused interface
 
-$$\text{Patient Symptom Check} \xrightarrow{\text{MedX AI}} \text{Clinical Triage} \xrightarrow{\text{Specialist Referral}} \text{Doctor Consultation} \xrightarrow{\text{Digital e-Rx}} \text{E-Pharmacy Delivery}$$
+## Platform Flow
 
----
+```text
+Patient Symptoms
+      |
+      v
+MedX AI Clinical Triage
+      |
+      v
+Red-Flag or Standard Guidance
+      |
+      +------------------------+
+      v                        v
+Specialist Referral     Emergency Guidance
+      |
+      v
+Doctor Consultation
+      |
+      v
+Digital e-Prescription
+      |
+      v
+E-Pharmacy, Laboratory, or Radiology
+```
 
-## 🚀 Getting Started
+## Project Structure
+
+```text
+public/          Static public assets and MedX logo
+src/
+  assets/        Images and application logos
+  Components/    Shared UI components
+  Pages/         Patient, doctor, pharmacy, AI, and dashboard interfaces
+  Routes.jsx     Application route definitions
+  data/          Clinical protocol and offline triage data
+```
+
+## Getting Started
 
 ### Prerequisites
-- Node.js (v18 or higher recommended)
-- npm or yarn
+
+- Node.js 18 or newer
+- npm
 
 ### Installation
 
 ```bash
-# Clone the repository
-git clone https://github.com/MohamedAttaMohamed/MedX-Africa-Union-App.git
-
-# Navigate into project directory
-cd MedX-Africa-Union-App
-
-# Install dependencies
+git clone https://github.com/HackOdisha-6-0/MedX-Africa-Union-HackOdisha-6.0.git
+cd MedX-Africa-Union-HackOdisha-6.0
 npm install
-
-# Start local development server
+cp .env.example .env
 npm run dev
 ```
 
-The application will be live at:  
-👉 **`http://localhost:5173/`**
+Open http://localhost:5173.
 
-### Building for Production
+Set `VITE_GEMINI_API_KEY` in `.env` to enable live Google Gemini responses. If the API is unavailable or throttled, MedX continues with its offline clinical triage fallback.
+
+### Production Build
 
 ```bash
 npm run build
+npm run preview
 ```
 
----
+## Hackathon Team
 
-## 👨‍💻 Hackathon Team
+- Mohamed Atta — Team Lead & AI Specialist
+- Omar Tammam — Software Quality & Full Stack Engineer
+- Zyad Youssef — Software Engineer
+- Farag Sherif — Frontend Developer
+- Amira Ragab — UI/UX Designer
+- Moatasem — Backend Developer
 
-- **Mohamed Atta** — Team Lead & AI Specialist (`mohamedatta8921@gmail.com`)
-- **Omar Tammam** — Software Quality & Full Stack Engineer
-- **Zyad Youssef** — Software Engineer
-- **Farag Sherif** — Frontend Developer
-- **Amira Ragab** — UI/UX Designer
-- **Moatasem** — Backend Developer
+## Acknowledgements
 
----
+Developed for the African Union — AI for All Hackathon with support from:
 
-## 📄 License & Acknowledgements
-
-Developed as part of the **African Union — AI for All Hackathon**. Special thanks to:
-- African Youth Advisory Board on Disaster Risk Reduction (AYAB-DRR)
+- African Youth Advisory Board on Disaster Risk Reduction
 - Stellenbosch University
 - Anna Lindh Foundation
-- The European Union
+- European Union
